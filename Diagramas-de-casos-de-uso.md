@@ -15,7 +15,7 @@ Nos diagramas:
 
 ### Figura 7 — Conta, busca e agendamento
 
-![Figura 7 – Diagrama de casos de uso do paciente: conta, busca e agendamento](https://github.com/fatecrl-ite004/Vezzo_AulaDanilo/blob/main/Figura-07.png)
+![Figura 7 – Diagrama de casos de uso do paciente: conta, busca e agendamento](https://raw.githubusercontent.com/fatecrl-ite004/Vezzo_AulaDanilo/main/Figura-07.png)
 
 O paciente realiza cadastro e login, recupera a senha e gerencia o perfil. Também busca profissionais, podendo filtrar os resultados, e visualiza o perfil profissional. O agendamento inclui a consulta de horários disponíveis e o registro do agendamento pelo sistema. A reserva deve ser confirmada pelo paciente dentro do prazo estabelecido. O diagrama também contempla remarcação, cancelamento, visualização de agendamentos, notificações, lembretes e histórico de consultas.
 
