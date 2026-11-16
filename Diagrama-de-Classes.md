@@ -10,7 +10,7 @@ A modelagem foi dividida em dois diagramas para preservar a legibilidade: **clas
 
 ## 2. Diagrama de classes centrais
 
-![Diagrama de classes centrais do Vezzo, com Perfil, Paciente, Profissional, Agenda, Horário, Consulta e Configuração Profissional](imagens/classes-centrais.png)
+![Diagrama de classes centrais do Vezzo, com Perfil, Paciente, Profissional, Agenda, Horário, Consulta e Configuração Profissional](https://github.com/fatecrl-ite004/Vezzo_AulaDanilo/blob/main/imagens/classes-centrais.png)
 
 *Figura 1 — Modelo das classes centrais do Vezzo. Fonte: elaborado para a documentação do projeto, a partir da modelagem do TCC.*
 
@@ -43,7 +43,7 @@ O profissional disponibiliza horários em uma agenda. O paciente consulta as op�
 
 ## 3. Diagrama de classes complementares
 
-![Diagrama de classes complementares do Vezzo, incluindo bloqueios, recorrências, confirmação, fila de espera, encaixe, notificações e histórico de consultas](images/classes-complementares.png)
+![Diagrama de classes complementares do Vezzo, incluindo bloqueios, recorrências, confirmação, fila de espera, encaixe, notificações e histórico de consultas](https://github.com/fatecrl-ite004/Vezzo_AulaDanilo/blob/main/imagens/classes-complementares.png)
 
 *Figura 2 — Modelo das classes complementares do Vezzo. Fonte: elaborado para a documentação do projeto, a partir da modelagem do TCC.*
 
