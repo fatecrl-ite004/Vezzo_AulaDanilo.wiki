@@ -16,7 +16,7 @@ As tabelas estão agrupadas por responsabilidade:
 
 ## Modelo Entidade-Relacionamento
 
-![Figura 29 – Modelo Entidade-Relacionamento do banco de dados do Vezzo](images/Figura-29.png)
+![Figura 29 – Modelo Entidade-Relacionamento do banco de dados do Vezzo](https://github.com/fatecrl-ite004/Vezzo_AulaDanilo/blob/main/imagens/Figura-29.png)
 
 O MER representa as tabelas existentes no banco de dados e seus relacionamentos, considerando chaves primárias e estrangeiras.
 
