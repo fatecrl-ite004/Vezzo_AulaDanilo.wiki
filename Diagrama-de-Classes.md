@@ -10,7 +10,7 @@ A modelagem foi dividida em dois diagramas para preservar a legibilidade: **clas
 
 ## 2. Diagrama de classes centrais
 
-![Diagrama de classes centrais do Vezzo, com Perfil, Paciente, Profissional, Agenda, Horário, Consulta e Configuração Profissional](images/classes-centrais.png)
+![Diagrama de classes centrais do Vezzo, com Perfil, Paciente, Profissional, Agenda, Horário, Consulta e Configuração Profissional](imagens/classes-centrais.png)
 
 *Figura 1 — Modelo das classes centrais do Vezzo. Fonte: elaborado para a documentação do projeto, a partir da modelagem do TCC.*
 
